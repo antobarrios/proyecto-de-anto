@@ -23,6 +23,7 @@ off-chain/.env
 # OS
 .DS_Store
 Thumbs.db
-/n.env/nlogs/
+logs/
+devnet/logs/
 devnet/.yaci-devnet.log
-*history
+*.history
