@@ -37,6 +37,9 @@ validator hilvana {
     expect Some(own_input) =
       list.find(tx.inputs, fn(i) { i.output_reference == own_ref })
     let own_cred = own_input.output.address.payment_credential
+    let locked = assets.lovelace_of(own_input.output.value)
+    expect locked >= d.amount 
+
     // Evita la "doble satisfaccion": solo un deposito de HILVANA por tx.
     let only_one =
       list.length(
