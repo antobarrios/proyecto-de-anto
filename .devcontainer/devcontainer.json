@@ -1,0 +1,10 @@
+{
+  "name": "HILVANA",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" },
+    "ghcr.io/devcontainers/features/java:1": { "version": "21" }
+  },
+  "postCreateCommand": "curl --proto '=https' --tlsv1.2 -sSf https://just.systems/install.sh | sudo bash -s -- --to /usr/local/bin && curl -sSfL https://install.aiken-lang.org | bash && $HOME/.aiken/bin/aikup install v1.1.24 && echo 'export PATH=$HOME/.aiken/bin:$PATH' >> $HOME/.bashrc",
+  "forwardPorts": [5173]
+}
