@@ -1,0 +1,20 @@
+{
+  "name": "hilvana-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "test": "node --test src/lib.test.mjs"
+  },
+  "dependencies": {
+    "@meshsdk/core": "2.0.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11",
+    "vite-plugin-node-polyfills": "^0.22.0",
+    "vite-plugin-top-level-await": "^1.4.4",
+    "vite-plugin-wasm": "^3.3.0"
+  }
+}
